@@ -1,0 +1,172 @@
+@import 'tailwindcss';
+@import '@fontsource/big-shoulders-display/latin-800';
+@import '@fontsource/big-shoulders-display/latin-900';
+@import '@fontsource/schibsted-grotesk/latin-400';
+@import '@fontsource/schibsted-grotesk/latin-600';
+@import '@fontsource/martian-mono/latin-400';
+@import '@fontsource/martian-mono/latin-700';
+
+/* Tokens da direção A — Floor Select (07 Design System v0.2, 2026-11-09). */
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 30rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 75rem;
+  --breakpoint-2xl: 90rem;
+
+  --color-*: initial;
+  /* Âmbar chapado: o prédio. Sem gradiente nem grão. */
+  --color-bg: #ffae00;
+  /* Placas, campos, folhas. */
+  --color-surface: #ffffff;
+  /* Tinta: cabine e seções escuras. */
+  --color-surface-ink: #120a08;
+  /* Portas da cabine e fundo da amostra. */
+  --color-surface-door: #c9cdd2;
+  --color-ink: #120a08;
+  --color-text-soft: #3d2f2a;
+  --color-text-soft-surface: #4a3d38;
+  --color-on-ink: #ffffff;
+  --color-on-ink-soft: #a39a95;
+  --color-accent-on-ink: #ffae00;
+  --color-primary: #120a08;
+  --color-primary-hover: #2b1d18;
+  --color-on-primary: #ffffff;
+  /* Vermelho: só o andar aceso, e só sobre a tinta (no âmbar dá 2,25:1). */
+  --color-signal: #e8391d;
+  --color-focus: #0b3bd9;
+  --color-focus-on-ink: #ffae00;
+  --color-error: #b3200e;
+  --color-success: #0b6b2e;
+  --color-disabled-bg: #c9cdd2;
+  --color-disabled-text: #5a4e49;
+  --color-border: #120a08;
+  --color-border-soft: #a39a95;
+  /* Interior da cabine (só desenho). */
+  --color-cabin: #2b1d18;
+  --color-transparent: transparent;
+
+  --font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --font-sans: 'Schibsted Grotesk', system-ui, sans-serif;
+  --font-mono: 'Martian Mono', ui-monospace, monospace;
+
+  /* Escalam do frame 390 até o 1440 (valores do 07). */
+  --text-h2: clamp(3.5rem, 2.3rem + 4.9vw, 6rem);
+  --text-h2--line-height: 0.88;
+  --text-h3: clamp(1.75rem, 1.5rem + 0.6vw, 2.25rem);
+  --text-h3--line-height: 1;
+  --text-body-l: clamp(1.0625rem, 0.97rem + 0.38vw, 1.25rem);
+  --text-body-l--line-height: 1.35;
+  --text-body-m: 1.0625rem;
+  --text-body-m--line-height: 1.4;
+  --text-body-s: 0.875rem;
+  --text-body-s--line-height: 1.45;
+  --text-label: 0.8125rem;
+  --text-label--line-height: 1.2;
+  --text-label-s: 0.625rem;
+  --text-label-s--line-height: 1.2;
+  --text-row: 1.125rem;
+  --text-row--line-height: 1.3;
+  --text-button-l: clamp(1.25rem, 1.05rem + 0.6vw, 1.625rem);
+  --text-button-l--line-height: 1.15;
+  --text-button-m: 1.125rem;
+  --text-button-m--line-height: 1.15;
+  --text-price-l: clamp(5rem, 3.6rem + 5.6vw, 8rem);
+  --text-price-l--line-height: 0.9;
+  --text-price-s: 2.5rem;
+  --text-price-s--line-height: 1;
+  --text-logo: 1.875rem;
+  --text-logo--line-height: 1;
+  --text-floor: 2rem;
+  --text-floor--line-height: 1;
+  --text-nav-big: 2rem;
+  --text-nav-big--line-height: 1;
+
+  --radius-*: initial;
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-round: 999px;
+
+  /* Sombras chapadas, sem desfoque, como placa de metal. */
+  --shadow-*: initial;
+  --shadow-hard: 6px 6px 0 0 #120a08;
+  --shadow-pressed: 2px 2px 0 0 #120a08;
+  --shadow-mockup: 10px 14px 24px 0 rgb(18 10 8 / 0.35);
+
+  --motion-duration-fast: 150ms;
+  --motion-duration-base: 240ms;
+  --motion-duration-indicator: 400ms;
+  --motion-duration-doors: 900ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-ease-settle: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --motion-ease-mechanical: cubic-bezier(0.7, 0, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-bg font-sans text-body-m text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-bg);
+  }
+  /* 07: anel de 3 px com 3 px de folga; azul no claro, âmbar na tinta (.on-ink). Nunca removido. */
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+  }
+  .on-ink :focus-visible,
+  .on-ink:focus-visible {
+    outline-color: var(--color-focus-on-ink);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Big Shoulders Display Black em caixa alta: títulos, preço, botões de andar. */
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.005em;
+}
+
+/* label/mono (07): Martian Mono Bold 13, caixa alta. Placas, metadados, nav. */
+@utility label {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/*
+ * display/hero (07: 200/84%, mobile 89/84%). A linha mais larga ("ONE FLOOR") mede 3,9 em, então o título escala
+ * pela largura da própria coluna (o pai é @container): 89 px no 390, até 200 px no desktop.
+ */
+@utility text-hero {
+  font-size: min(12.5rem, calc(100cqi / 3.95));
+  line-height: 0.84;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+    animation: none !important;
+  }
+}
