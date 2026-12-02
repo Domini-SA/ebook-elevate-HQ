@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
 
+import buttonsImg from '@/assets/photos/elevator-buttons.jpg';
 import { directory, panel } from '@/shared/content';
 import { ButtonLink, CheckIcon, DirectoryRow, Eyebrow, Reveal, Section } from '@/shared/design-system';
 import { FLOORS, floorId } from '@/shared/floors';
@@ -96,6 +97,15 @@ export function Directory() {
               {directory.cardCta}
             </ButtonLink>
           </div>
+          <img
+            src={buttonsImg}
+            alt={directory.photoAlt}
+            width={1024}
+            height={692}
+            loading="lazy"
+            decoding="async"
+            className="mt-8 aspect-[16/9] w-full object-cover shadow-[6px_6px_0_0_var(--color-bg)]"
+          />
         </div>
       </div>
     </Section>

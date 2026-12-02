@@ -1,3 +1,7 @@
+import deskImg from '@/assets/photos/desk-notebook-coffee.jpg';
+import panelImg from '@/assets/photos/elevator-panel-lit.jpg';
+import laptopImg from '@/assets/photos/laptop-desk-clock.jpg';
+import teaImg from '@/assets/photos/morning-tea-book.jpg';
 import { capacity, ctaPriced, faq, fare, PRICE, who } from '@/shared/content';
 import {
   ButtonLink,
@@ -31,7 +35,26 @@ export function Who() {
         </Reveal>
       </div>
 
-      <div className="mt-12 grid gap-8 md:grid-cols-2">
+      <div className="mt-12 grid grid-cols-2 gap-4 md:gap-8">
+        {[
+          { src: teaImg, alt: who.photos.morning },
+          { src: laptopImg, alt: who.photos.desk },
+        ].map((p, i) => (
+          <Reveal key={p.src} i={i}>
+            <img
+              src={p.src}
+              alt={p.alt}
+              width={1024}
+              height={683}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[4/3] w-full border-2 border-border object-cover shadow-hard md:aspect-[3/2]"
+            />
+          </Reveal>
+        ))}
+      </div>
+
+      <div className="mt-8 grid gap-8 md:grid-cols-2">
         <Reveal className="border-2 border-border bg-surface p-6 shadow-hard md:p-8">
           <h3 className="label">{who.forTitle}</h3>
           <ul className="mt-3">
@@ -82,6 +105,15 @@ export function Fare() {
             meta={fare.tagMeta}
             className="shadow-[6px_6px_0_0_var(--color-bg)]"
           />
+          <img
+            src={deskImg}
+            alt={fare.photoAlt}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-10 aspect-[3/2] w-full object-cover shadow-[6px_6px_0_0_var(--color-bg)]"
+          />
         </Reveal>
         <div>
           <Reveal>
@@ -128,6 +160,17 @@ export function Faq() {
           </Reveal>
           <Reveal as="p" i={2} className="mt-5 max-w-[22rem] text-body-m">
             {faq.note}
+          </Reveal>
+          <Reveal i={3} className="mt-8 max-w-[22rem] max-lg:hidden">
+            <img
+              src={panelImg}
+              alt={faq.photoAlt}
+              width={1024}
+              height={679}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[4/5] w-full border-2 border-border object-cover shadow-hard"
+            />
           </Reveal>
         </div>
         <Reveal>

@@ -86,6 +86,7 @@ export const directory = {
   cardTitle: (label: string, name: string) => `Floor ${label} — ${name}`,
   cardNote: 'Three boxes, 15 minutes. Tomorrow, press the next floor.',
   cardCta: 'Start on this floor',
+  photoAlt: 'A panel of numbered elevator buttons with braille labels',
 };
 
 export const sample = {
@@ -105,6 +106,7 @@ export const sample = {
   passWeek: 'Week 1 · Day 4',
   passNote: 'Write the door here:',
   cta: 'Download the sample (PDF)',
+  photoAlt: 'Hand writing with a pen in an open paper planner',
   /** FICTÍCIO: amostra-modelo gerada por scripts/make-sample.py até existir o PDF real. */
   file: '/samples/elevate-hq-sample.pdf',
 };
@@ -119,6 +121,10 @@ export const who = {
     'You want one step for today, not a list of 30 habits.',
     'You work on a screen, for a company or on your own.',
   ],
+  photos: {
+    morning: 'A cup of tea and an open book on a bed in morning light',
+    desk: 'A laptop showing the time on a wooden desk next to a stack of notebooks',
+  },
   notTitle: 'Not for you if',
   not: [
     'You want a coach, therapy or medical advice. This is a method, not treatment.',
@@ -139,6 +145,7 @@ export const fare = {
     'One page per floor to print and keep on the desk',
     'Free updates to this edition, same library link',
   ],
+  photoAlt: 'An open notebook and pen on a desk beside a laptop and a cup of coffee',
   refundLabel: 'Refund',
   refund: `${REFUND_DAYS} days, no questions. Email ${CONTACT} and we refund the full ${PRICE} to the same card.`,
   noteLabel: 'Notice',
@@ -149,6 +156,7 @@ export const faq = {
   eyebrow: 'Floor PH',
   title: 'FAQ',
   note: `Something else? Write to ${CONTACT}. A person answers within two working days.`,
+  photoAlt: 'Lit elevator buttons for floors 10 to 15 in a dark cabin',
   items: [
     {
       q: 'What do I get, exactly?',
