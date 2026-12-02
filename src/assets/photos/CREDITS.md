@@ -9,4 +9,4 @@ All photos found through the Openverse API (api.openverse.org), public domain / 
 | writing-in-planner.jpg | https://www.rawpixel.com/image/5916185/image-paper-public-domain-hand | rawpixel | CC0 |
 | morning-tea-book.jpg | https://www.rawpixel.com/image/3237388/free-photo-image-tea-open-book-bed | rawpixel | CC0 |
 | laptop-desk-clock.jpg | https://www.rawpixel.com/image/5928337/photo-image-background-public-domain-business | rawpixel | CC0 |
-| desk-notebook-coffee.jpg | https://www.rawpixel.com/image/5907437/photo-image-public-domain-computer-coffee | rawpixel | CC0 |
+| pen-notepad.jpg | https://www.rawpixel.com/image/5969399/notepad-and-pen | rawpixel | CC0 |

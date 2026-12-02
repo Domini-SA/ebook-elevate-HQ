@@ -145,7 +145,7 @@ export const fare = {
     'One page per floor to print and keep on the desk',
     'Free updates to this edition, same library link',
   ],
-  photoAlt: 'An open notebook and pen on a desk beside a laptop and a cup of coffee',
+  photoAlt: 'A black pen resting on a small lined notepad in warm, low light',
   refundLabel: 'Refund',
   refund: `${REFUND_DAYS} days, no questions. Email ${CONTACT} and we refund the full ${PRICE} to the same card.`,
   noteLabel: 'Notice',

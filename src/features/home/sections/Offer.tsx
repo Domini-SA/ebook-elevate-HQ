@@ -1,7 +1,7 @@
-import deskImg from '@/assets/photos/desk-notebook-coffee.jpg';
 import panelImg from '@/assets/photos/elevator-panel-lit.jpg';
 import laptopImg from '@/assets/photos/laptop-desk-clock.jpg';
 import teaImg from '@/assets/photos/morning-tea-book.jpg';
+import penImg from '@/assets/photos/pen-notepad.jpg';
 import { capacity, ctaPriced, faq, fare, PRICE, who } from '@/shared/content';
 import {
   ButtonLink,
@@ -106,7 +106,7 @@ export function Fare() {
             className="shadow-[6px_6px_0_0_var(--color-bg)]"
           />
           <img
-            src={deskImg}
+            src={penImg}
             alt={fare.photoAlt}
             width={1024}
             height={683}
